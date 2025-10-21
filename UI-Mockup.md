@@ -1,2 +1,2 @@
-<img width="100%" alt="Mockup P1" src="https://github.com/user-attachments/assets/5394489e-6bdd-4568-94bb-dd594dc08405" />
-<img width="100%" alt="Mockup P2" src="https://github.com/user-attachments/assets/f7f27e4d-f612-4af1-b76d-d7d85a07bd8f" />
+<img width="100%" alt="Mockup P1" src="https://github.com/user-attachments/assets/ba4db4b6-e4bc-42a3-ad4a-1f61141c270f" />
+<img width="100%" alt="Mockup P2" src="https://github.com/user-attachments/assets/58ad3688-066f-4a6d-93c3-e8d46181e47f" />
