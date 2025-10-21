@@ -35,6 +35,7 @@ TBA
 * Verified issue formatting, labeling, and assignment consistency across the repository.
 
 **Links:**
+
 Issues: https://github.com/CMPUT301F25oracle/chance/issues
 
 Project: https://github.com/orgs/CMPUT301F25oracle/projects/2
