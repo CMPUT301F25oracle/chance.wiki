@@ -1,3 +1,6 @@
+CRC cards are available in [/doc/CRC Cards.md](https://github.com/CMPUT301F25oracle/chance/blob/main/doc/CRC%20Cards.md) and are also accessible in the Wiki.
+
+
 Event  
 Lottery  
 User/Entrant  
@@ -211,4 +214,4 @@ Administrator
 \------------------------------------------------------------------------------------------------------------
 
 
-Detailed CRC cards and analysis are available in [/doc/CRC Cards.md](https://github.com/CMPUT301F25oracle/chance/blob/main/doc/CRC%20Cards.md) and linked in the Wiki.
+
