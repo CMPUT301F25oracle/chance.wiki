@@ -46,14 +46,14 @@ During each meeting, we:
   - Worked on CRC cards during call, discussing controller class.
   - Piecing away at more of the CRC work.
   - Made CRC cards for 
-Event
-Lottery
-User/Entrant
-Organizer
-Waiting list
-Invitation
-QR code reader
-Sign up
+-Event
+-Lottery
+-User/Entrant
+-Organizer
+-Waiting list
+-Invitation
+-QR code reader
+-Sign up
   - Sent email to TA with work done asking for feedback
 - Oct. 20, 2025
   - Recieved feedback from TA, started implementing changes
