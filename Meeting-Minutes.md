@@ -45,8 +45,32 @@ During each meeting, we:
 - Oct. 19, 2025
   - Worked on CRC cards during call, discussing controller class.
   - Piecing away at more of the CRC work.
+  - Made CRC cards for 
+Event
+Lottery
+User/Entrant
+Organizer
+Waiting list
+Invitation
+QR code reader
+Sign up
+  - Sent email to TA with work done asking for feedback
 - Oct. 20, 2025
+  - Recieved feedback from TA, started implementing changes
   - Communicated through messaging and did finishing touches on CRC cards
+  - created activity and controller classes based on feedback
+EventListActivity
+EventDetailActivity
+EventCreateActivity
+QRScanActivity
+SignUpActivity
+ProfileActivity
+EventController
+LotteryController
+ProfileController
+SignUpController
+Administrator
+  - pushed imlementation on wiki
 ---
 ### UI Design team
 - Oct. 13, 2025
