@@ -1,4 +1,42 @@
+<!--<details>-->
+<!--<summary>Click to expand Project Part 2 meeting minutes</summary>-->
+
+# Project Part 2 meeting minutes
+For project part two, we split into three teams of two:
+
+- User Stories team
+  - Rishit (rishitsi)
+  - Manan (magarwa1)
+- CRC Card team
+  - Chaitanya (cthakur)
+  - Harman (hphull)
+- UI Design team
+  - Zimeng (qzimeng)
+  - Christopher (chlamers)
+
+Each team compiled their own meeting minutes while working on their portions, as listed below:
+### CRC Card team meeting minutes
+- Oct. 13, 2025
+  - Went through CRC card requirements together on call during weekly meeting.
+  - Began planning how to the problems and CRC implementation.
+- Oct. 19, 2025
+  - Worked on CRC cards during call, discussing controller class.
+  - Piecing away at more of the CRC work.
+- Oct. 20, 2025
+  - Communicated through messaging and did finishing touches on CRC cards
+
+### UI Design team
+- Oct. 13, 2025
+  - We discussed which software we would use for mockups.
+  - Went over possible UI ideas with entire team.
+  - Planned next meeting.
+- Oct. 17, 2025
+  - Met in person to begin planning out UI design.
+  - Did a "pair programming" approach with the UI, using one computer for reference interfaces, and the other to piece together the 
+    different components as we discussed the design.
+  - Settled on a theme the UI could follow, completed the `login screen`, `home screen`, and `profile screen`.
 TBA
+<!--</details>-->
 
 ## Meeting Minutes – User Story Development and Issue Management
 **Attendees: Rishit Grover, Manan Ag**
