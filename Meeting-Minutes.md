@@ -59,17 +59,17 @@ Sign up
   - Recieved feedback from TA, started implementing changes
   - Communicated through messaging and did finishing touches on CRC cards
   - created activity and controller classes based on feedback
-EventListActivity
-EventDetailActivity
-EventCreateActivity
-QRScanActivity
-SignUpActivity
-ProfileActivity
-EventController
-LotteryController
-ProfileController
-SignUpController
-Administrator
+-EventListActivity
+-EventDetailActivity
+-EventCreateActivity
+-QRScanActivity
+-SignUpActivity
+-ProfileActivity
+-EventController
+-LotteryController
+-ProfileController
+-SignUpController
+-Administrator
   - pushed imlementation on wiki
 ---
 ### UI Design team
