@@ -1,6 +1,6 @@
 TBA
 
-## Meeting Minutes – User Story Development and Issue Management
+## User Story Development and Issue Management
 **Attendees: Rishit Grover, Manan Ag**
 
 **Project: Event Lottery System**
