@@ -90,4 +90,95 @@ During each meeting, we:
   - Completed our story board of application flow.
 - Oct. 21, 2025
   - Reviewed project over text communication, both giving our approval to submit it to the wiki.
+
+# Project Part 3 Meeting Minutes
+
+For Project Part 3 (Halfway Checkpoint), we reorganized into specialized teams to implement core functionality:
+
+**Team Structure:**
+* **MVC Implementation team**
+  * Rishit (rishitsi)
+  * Manan (magarwa1)
+* **UI Mockups team**
+  * Christopher (chlamers)
+  * Zimeng (qzimeng)
+* **Testing & UML team**
+  * Harman (hphull)
+  * Chaitanya (cthakur)
+
+Each team compiled their own meeting minutes while working on their portions, as listed below:
+
+---
+
+## MVC Implementation Team Meeting Minutes
+
+During each meeting, we:
+* Developed model classes, controllers, and view components
+* Integrated Firebase for backend functionality
+* Ensured code structure aligned with project architecture
+
+Below is our meetings history:
+
+**October 30, 2025**
+* Received feedback and requirements for halfway checkpoint implementation
+* Discussed division of work for MVC implementation
+* Planned to have 95% of halfway user stories complete by next Thursday
+* Agreed to update project backlog as each user story is completed
+
+**November 4, 2025**
+* Began generating base classes for the application
+* Created foundational model classes (Event, Entrant, Organizer, Administrator, Lottery, WaitingList)
+* Started implementing controller classes (EventController, LotteryController, ProfileController)
+* Set up Firebase integration structure
+* Developed FirebaseManager for centralized Firebase operations
+* Implemented QRCodeHandler for QR code generation and scanning
+* Created adapter classes for RecyclerViews (EventListAdapter, NotificationAdapter, AdminListAdapter)
+* Implemented utility classes (DateUtils, DialogUtils, ValidationUtils)
+
+---
+
+## UI Mockups Team Meeting Minutes
+
+**November 1, 2025 (Weekend)**
+* Worked on converting mockups to XML layouts
+* Created activity layouts for core screens (EventListActivity, EventDetailActivity, ProfileActivity)
+* Developed reusable UI components and templates
+* Implemented Material Design components across the application
+
+**November 2, 2025 (Weekend)**
+* Finalized remaining XML layouts
+* Created layout files for notifications, admin panel, and organizer dashboard
+* Ensured consistency across all UI screens
+* Integrated navigation components and bottom navigation
+* Prepared layouts for testing integration
+
+---
+
+## Testing & UML Team Meeting Minutes
+
+**October 30, 2025**
+* Received assignment for both UML diagram creation and regular testing
+* Discussed approach for comprehensive testing strategy
+* Noted that testing cannot be broken up and requires collaborative effort
+
+**November 6, 2025**
+* Generated updated CRC cards based on implementation progress
+* Began work on UML class diagrams
+* Documented relationships between classes, controllers, and activities
+
+**November 7, 2025**
+* Continued development of comprehensive UML diagrams
+* Started creating unit tests for model and controller classes
+* Prepared testing documentation and test cases
+* Worked on integration testing strategy for Firebase operations
+
+---
+
+## Feedback & Next Steps (from October 30, 2025 meeting)
+* **Deadline:** 95% completion of halfway checkpoint by November 7, 2025
+* **Requirements:**
+  * App should be functional for demonstration
+  * Update project backlog continuously
+  * Close user story issues as each is completed
+  * Attend weekly lab meetings at 5 PM
 <!--</details>-->
